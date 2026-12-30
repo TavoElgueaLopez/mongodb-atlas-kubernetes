@@ -183,3 +183,5 @@ require (
 	sigs.k8s.io/json v0.0.0-20241014173422-cfa47c3a1cc8 // indirect
 	sigs.k8s.io/yaml v1.6.0
 )
+
+replace golang.org/x/crypto v0.43.0 => patch.socket.dev/gopatch/f02cb2a5-5c9d-4611-89db-404e73657d46 v0.43.0-socketpatch.1
